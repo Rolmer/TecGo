@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TECGO | Centro de Tecnología, Robótica, IA y FabLab para Niños y Adolescentes</title>
+  <meta name="description" content="Centro de enseñanza tecnológica para niños y adolescentes desde 6 años. Talleres presenciales (Colegio Santa María de Fátima) y virtuales: Impresión 3D, Robótica EV3 y Tinkercad, Electrónica Kids con kit, IA escolar, Arquitectura Kids, Escultura con Yeso, Láser CO2 y Ábaco + Cubo Rubik." />
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Barra superior de avisos -->
+  <div class="top-banner">
+    <div class="container top-banner__inner">
+      <span class="top-banner__pill">INICIOS 11 Y 12 DE ENERO</span>
+      <p>
+        <strong>Presencial (Mañanas):</strong> Colegio Santa María de Fátima (al costado de la Bombonera) · <strong>Virtual (Tardes):</strong> En vivo · <strong>WhatsApp:</strong> <a href="https://wa.me/51980053992" target="_blank" rel="noopener noreferrer" class="top-banner__link">980 053 992</a>
+      </p>
+      <a href="#horarios" class="top-banner__link">Ver horarios →</a>
+    </div>
+  </div>
+
+  <!-- Navegación principal -->
+  <header class="site-header" id="inicio">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand" aria-label="TECGO Inicio">
+        <div class="brand__logo-wrap">
+          <img src="logo.jpg" alt="Logo de TECGO" class="brand__logo" />
+        </div>
+        <div class="brand__text">
+          <span class="brand__name">TECGO</span>
+          <span class="brand__tagline">Tecnología para Niños y Adolescentes</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#modalidades" class="nav-link">Modalidades</a>
+        <a href="#talleres" class="nav-link">Talleres</a>
+        <a href="#fablab" class="nav-link">FabLab &amp; Láser CO2</a>
+        <a href="#horarios" class="nav-link">Horarios</a>
+        <a href="#flyers" class="nav-link">Flyers</a>
+        <a href="#faq" class="nav-link">Preguntas</a>
+        <a href="#inscripcion" class="btn btn--primary btn--sm nav-cta">Inscribirme</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Cósmico TECGO -->
+    <section class="hero">
+      <div class="hero__bg-glow hero__bg-glow--one" aria-hidden="true"></div>
+      <div class="hero__bg-glow hero__bg-glow--two" aria-hidden="true"></div>
+      <div class="hero__stars" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__badge">
+            <span class="pulse-dot"></span>
+            Sede Colegio Santa María de Fátima · Presencial &amp; Virtual
+          </div>
+
+          <h1 class="hero__title">
+            Donde niños y adolescentes <span class="text-gradient">diseñan, programan y construyen</span> el futuro
+          </h1>
+
+          <p class="hero__subtitle">
+            Talleres prácticos desde los <strong>6 años</strong>: <strong>Impresión 3D, Robótica con EV3 y Tinkercad, Electrónica Kids (con Kit incluido), IA Escolar, YouTuber Kids IA, Arquitectura Kids, Escultura con Yeso, Láser CO2</strong> y <strong>Ábaco Japonés + Cubo Rubik</strong>.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#talleres" class="btn btn--gold btn--lg">
+              Explorar los 12 Talleres
+            </a>
+            <a href="https://wa.me/51980053992?text=Hola%20TECGO%2C%20deseo%20informaci%C3%B3n%20sobre%20los%20talleres%20presenciales%20y%20virtuales." target="_blank" rel="noopener noreferrer" class="btn btn--outline-light btn--lg">
+              WhatsApp: 980 053 992
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat-pill">
+              <strong>12 Talleres</strong>
+              <span>Presencial y Virtual</span>
+            </div>
+            <div class="stat-pill">
+              <strong>6+ Años</strong>
+              <span>Grupos por edad</span>
+            </div>
+            <div class="stat-pill">
+              <strong>11 y 12 Ene</strong>
+              <span>Inicios de Enero</span>
+            </div>
+            <div class="stat-pill">
+              <strong>Kit Incluido</strong>
+              <span>En Electrónica Kids</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-showcase">
+            <div class="hero-showcase__header">
+              <div class="hero-showcase__brand">
+                <img src="logo.jpg" alt="TECGO Emblema" />
+                <div>
+                  <span class="chip chip--gold">Inscripciones Abiertas</span>
+                  <h2>Presencial &amp; Virtual</h2>
+                </div>
+              </div>
+              <span class="hero-showcase__hint">Haz clic para ver detalle</span>
+            </div>
+
+            <div class="hero-flyer-mosaic">
+              <button type="button" class="mosaic-card" data-workshop-id="robotica-ev3">
+                <img src="Taller de Robótica EV3 con Inscripciones.png" alt="Taller de Robótica con EV3 Presencial" />
+                <div class="mosaic-card__overlay">
+                  <span class="badge badge--gold">Presencial · 11 Ene</span>
+                  <strong>Robótica con EV3</strong>
+                </div>
+              </button>
+
+              <button type="button" class="mosaic-card" data-workshop-id="impresion-3d">
+                <img src="Taller de Impresión 3D con Contacto.png" alt="Taller de Impresión 3D Presencial" />
+                <div class="mosaic-card__overlay">
+                  <span class="badge badge--gold">Presencial · 11 Ene</span>
+                  <strong>Impresión 3D</strong>
+                </div>
+              </button>
+
+              <button type="button" class="mosaic-card" data-workshop-id="electronica-virtual">
+                <img src="Taller de Electrónica Kids TECGo.png" alt="Taller de Electrónica Kids Virtual con Kit" />
+                <div class="mosaic-card__overlay">
+                  <span class="badge badge--cyan">Virtual + Kit · 11 Ene</span>
+                  <strong>Electrónica Kids</strong>
+                </div>
+              </button>
+
+              <button type="button" class="mosaic-card" data-workshop-id="ia-escolares">
+                <img src="Taller de Inteligencia Artificial para Escolares.png" alt="Taller de Inteligencia Artificial para Escolares" />
+                <div class="mosaic-card__overlay">
+                  <span class="badge badge--violet">Virtual · 11 Ene</span>
+                  <strong>IA para Escolares</strong>
+                </div>
+              </button>
+            </div>
+
+            <div class="hero-showcase__footer">
+              <span>📍 Sede Presencial: Colegio Santa María de Fátima (Al costado de la Bombonera) · 📱 980 053 992</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Modalidades -->
+    <section class="section modalities" id="modalidades">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Aprende como mejor se adapte a tu familia</span>
+          <h2 class="section-title">Modalidad Presencial (Mañanas) y Virtual (Tardes)</h2>
+          <p class="section-desc">
+            Elige entre nuestros talleres presenciales en el <strong>Colegio Santa María de Fátima</strong> o nuestras clases virtuales en vivo desde casa.
+          </p>
+        </div>
+
+        <div class="modality-grid">
+          <article class="modality-card modality-card--presencial">
+            <div class="modality-card__top">
+              <div class="modality-icon" aria-hidden="true">🛠️</div>
+              <span class="badge badge--gold">Mañanas · 9:00 a.m. a 1:00 p.m.</span>
+            </div>
+            <h3>Talleres Presenciales</h3>
+            <p>
+              En nuestra sede del <strong>Colegio Santa María de Fátima</strong> (Ref.: Al costado de la Bombonera). Experiencia 100% práctica con robots reales, impresoras 3D, electrónica, escultura y fabricación digital.
+            </p>
+            <ul class="check-list">
+              <li><strong>Robótica con EV3</strong> (6 a 8 años y 9 a 15 años)</li>
+              <li><strong>Impresión 3D</strong> y <strong>Carpintería Digital Láser CO2</strong></li>
+              <li><strong>Electrónica Kids</strong> (¡Incluye su Kit de Electrónica!)</li>
+              <li><strong>Arquitectura Kids</strong>, <strong>Escultura con Yeso</strong> y <strong>Ábaco Japonés + Cubo Rubik</strong></li>
+            </ul>
+            <div class="modality-card__footer">
+              <a href="#horarios" class="btn btn--primary btn--sm" data-jump-schedule="presencial">Ver horarios presenciales</a>
+            </div>
+          </article>
+
+          <article class="modality-card modality-card--virtual">
+            <div class="modality-card__top">
+              <div class="modality-icon" aria-hidden="true">💻</div>
+              <span class="badge badge--cyan">Tardes en Vivo · 4:00 p.m. a 8:00 p.m.</span>
+            </div>
+            <h3>Talleres Virtuales</h3>
+            <p>
+              Sesiones dinámicas en vivo con grupos segmentados por edad. Ideales para aprender programación, electrónica con kit físico en casa, IA responsable y diseño arquitectónico sin traslados.
+            </p>
+            <ul class="check-list">
+              <li><strong>Electrónica Kids Virtual</strong> (¡Incluye Kit de Electrónica!)</li>
+              <li><strong>Inteligencia Artificial para Escolares</strong> (creativa, segura y productiva)</li>
+              <li><strong>Robótica Creativa en Tinkercad</strong> (diseña, programa y simula)</li>
+              <li><strong>Arquitectura Kids</strong> y <strong>YouTuber Kids IA</strong></li>
+            </ul>
+            <div class="modality-card__footer">
+              <a href="#horarios" class="btn btn--secondary btn--sm" data-jump-schedule="virtual">Ver horarios virtuales</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo Completo de Talleres -->
+    <section class="section workshops" id="talleres">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Oferta Educativa Completa TECGO</span>
+          <h2 class="section-title">Nuestros 12 Talleres Presenciales y Virtuales</h2>
+          <p class="section-desc">
+            Filtra por modalidad o área temática. Haz clic en <strong>Ver detalle</strong> para ver el flyer oficial, qué aprenderán y sus horarios exactos.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar talleres">
+          <button type="button" class="filter-btn active" data-filter="all">Todos (12)</button>
+          <button type="button" class="filter-btn" data-filter="presencial">Presencial (7)</button>
+          <button type="button" class="filter-btn" data-filter="virtual">Virtual (5)</button>
+          <button type="button" class="filter-btn" data-filter="tech-ia">Robótica, Electrónica &amp; IA</button>
+          <button type="button" class="filter-btn" data-filter="maker">3D, Arquitectura &amp; Láser CO2</button>
+          <button type="button" class="filter-btn" data-filter="arte-mente">Escultura &amp; Ábaco + Rubik</button>
+        </div>
+
+        <div class="workshops-grid" id="workshopsGrid">
+          <!-- Renderizado dinámicamente desde script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Spotlight FabLab: Impresión 3D, Láser CO2, Electrónica, Escultura, Ábaco -->
+    <section class="section fablab" id="fablab">
+      <div class="container">
+        <div class="fablab__layout">
+          <div class="fablab__intro">
+            <span class="section-eyebrow section-eyebrow--light">Ecosistema Maker &amp; Desarrollo Cognitivo</span>
+            <h2 class="section-title section-title--light">
+              Del diseño digital a la creación física en nuestro Laboratorio
+            </h2>
+            <p class="fablab__lead">
+              En TECGO combinamos herramientas tecnológicas de vanguardia —impresión 3D, robótica LEGO EV3, electrónica con kits reales y máquinas de corte láser CO2— con arte en yeso, arquitectura y gimnasia cerebral con Ábaco Japonés y Cubo Rubik.
+            </p>
+            <div class="fablab__callout">
+              <strong>📍 Sede Presencial &amp; Supervisión Experta:</strong>
+              <p>
+                Nos encuentras en el <strong>Colegio Santa María de Fátima</strong> (Ref.: Al costado de la Bombonera). Todo el uso de equipos de corte, láser CO2 e impresoras 3D cuenta con guía y supervisión directa del docente.
+              </p>
+            </div>
+            <a href="#inscripcion" class="btn btn--gold btn--lg">Agenda una visita o separa tu vacante</a>
+          </div>
+
+          <div class="fablab__cards">
+            <div class="lab-feature">
+              <div class="lab-feature__icon">🖨️</div>
+              <h3>Impresión 3D</h3>
+              <p>Diseña modelos en computadora e imprímelos capa por capa: figuras, llaveros, engranajes y prototipos funcionales.</p>
+            </div>
+
+            <div class="lab-feature">
+              <div class="lab-feature__icon">⚡</div>
+              <h3>Láser CO2 &amp; Máquinas de Corte</h3>
+              <p>Carpintería digital de precisión: diseño vectorial, corte y grabado en madera/MDF para maquetas y piezas armables.</p>
+            </div>
+
+            <div class="lab-feature">
+              <div class="lab-feature__icon">🤖</div>
+              <h3>Robótica EV3 &amp; Electrónica</h3>
+              <p>Construye y programa robots con LEGO EV3 o arma circuitos reales con protoboard, LEDs y tu propio Kit de Electrónica.</p>
+            </div>
+
+            <div class="lab-feature">
+              <div class="lab-feature__icon">🎨</div>
+              <h3>Arquitectura &amp; Escultura con Yeso</h3>
+              <p>Maquetismo arquitectónico, visión espacial y escultura artística en yeso para modelar y pintar sus propias figuras.</p>
+            </div>
+
+            <div class="lab-feature lab-feature--wide">
+              <div class="lab-feature__icon">🧮</div>
+              <div>
+                <h3>Ábaco Japonés (Soroban) + Cubo Rubik</h3>
+                <p>
+                  Potencia el cálculo mental ágil, la concentración, la memoria visual y el pensamiento lógico paso a paso para niños desde los 7 años.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horarios de Inicio Enero -->
+    <section class="section schedules" id="horarios">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Programación Oficial · Inicios 11 y 12 de Enero</span>
+          <h2 class="section-title">Horarios Presenciales y Virtuales</h2>
+          <p class="section-desc">
+            Mañanas presenciales en el <strong>Colegio Santa María de Fátima</strong> y tardes virtuales en vivo. Filtra por modalidad o días de clase.
+          </p>
+        </div>
+
+        <div class="schedule-controls">
+          <button type="button" class="filter-btn active" data-schedule-filter="all">Todos los horarios</button>
+          <button type="button" class="filter-btn" data-schedule-filter="presencial">Presencial (Mañanas)</button>
+          <button type="button" class="filter-btn" data-schedule-filter="virtual">Virtual (Tardes)</button>
+          <button type="button" class="filter-btn" data-schedule-filter="lun-mie">Lunes y Miércoles</button>
+          <button type="button" class="filter-btn" data-schedule-filter="mar-jue">Martes y Jueves</button>
+        </div>
+
+        <div class="schedule-grid" id="scheduleGrid">
+          <!-- Renderizado dinámicamente desde script.js -->
+        </div>
+
+        <div class="schedule-note">
+          <div>
+            <strong>📍 Sede Presencial: Colegio Santa María de Fátima (Al costado de la Bombonera)</strong>
+            <p>¿Consultas sobre Carpintería Digital con Láser CO2 u otros horarios? Escríbenos directo al WhatsApp <strong>980 053 992</strong>.</p>
+          </div>
+          <a href="https://wa.me/51980053992?text=Hola%20TECGO%2C%20quiero%20consultar%20por%20los%20horarios%20de%20enero." target="_blank" rel="noopener noreferrer" class="btn btn--primary">Consultar por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería Oficial de Flyers -->
+    <section class="section flyers-gallery" id="flyers">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Afiches Oficiales TECGO</span>
+          <h2 class="section-title">Explora los 11 Flyers Presenciales y Virtuales</h2>
+          <p class="section-desc">
+            Haz clic en cualquier afiche para verlo en pantalla completa con todos sus detalles.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar flyers">
+          <button type="button" class="filter-btn active" data-flyer-filter="all">Todos (11)</button>
+          <button type="button" class="filter-btn" data-flyer-filter="presencial">Presenciales (6)</button>
+          <button type="button" class="filter-btn" data-flyer-filter="virtual">Virtuales (5)</button>
+        </div>
+
+        <div class="flyers-grid" id="flyersGrid">
+          <!-- Renderizado dinámicamente desde script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section class="section faq" id="faq">
+      <div class="container faq__container">
+        <div class="section-header">
+          <span class="section-eyebrow">Resolvemos tus dudas</span>
+          <h2 class="section-title">Preguntas Frecuentes para Padres</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿Dónde se dictan los talleres presenciales y desde qué edad pueden ingresar?</span>
+              <span class="faq-chevron">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Las clases presenciales se realizan en el <strong>Colegio Santa María de Fátima</strong> (referencia: al costado de la Bombonera) en horario de mañanas (9:00 a.m. a 1:00 p.m.). Contamos con grupos desde los <strong>6 años</strong> en Robótica EV3, desde <strong>7 años</strong> en Arquitectura Kids, Escultura con Yeso y Ábaco + Rubik, y desde <strong>8 años</strong> en Impresión 3D y Electrónica Kids.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿El taller de Electrónica Kids incluye materiales?</span>
+              <span class="faq-chevron">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>¡Sí! Tanto la versión <strong>Presencial</strong> como la versión <strong>Virtual</strong> de Electrónica Kids incluyen su <strong>Kit de Electrónica</strong> (con protoboard, LEDs, cables jumper, resistencias, pulsadores y componentes) para que experimenten de forma práctica.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿Cómo garantizan un uso seguro de la Inteligencia Artificial en niños y adolescentes?</span>
+              <span class="faq-chevron">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>En Inteligencia Artificial para Escolares y YouTuber Kids IA trabajamos con herramientas guiadas y criterios claros de ética digital, privacidad, uso productivo para el colegio y creatividad responsable.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿Qué se necesita para llevar los talleres en modalidad Virtual?</span>
+              <span class="faq-chevron">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Una computadora o laptop con conexión estable a internet, cámara y micrófono. Herramientas como Tinkercad funcionan directo desde el navegador web, y en Electrónica Kids trabajan además con su kit físico.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿Es seguro el trabajo con máquinas de corte, láser CO2 e impresión 3D?</span>
+              <span class="faq-chevron">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sí. Los alumnos realizan primero el diseño digital y la preparación de piezas en computadora, y la ejecución con máquina láser CO2, corte o impresión 3D se realiza bajo estricta supervisión y protocolos de seguridad del docente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulario de Inscripción -->
+    <section class="section enrollment" id="inscripcion">
+      <div class="container">
+        <div class="enrollment-card">
+          <div class="enrollment-card__info">
+            <span class="section-eyebrow section-eyebrow--light">Informes e Inscripciones</span>
+            <h2>Reserva tu vacante en TECGO</h2>
+            <p>
+              Completa los datos para generar tu ficha de inscripción y enviarla directo a nuestro WhatsApp oficial <strong>980 053 992</strong>.
+            </p>
+
+            <div class="enrollment-highlights">
+              <div class="highlight-row">
+                <span>📍</span>
+                <div>
+                  <strong>Sede Presencial</strong>
+                  <p>Colegio Santa María de Fátima · Ref.: Al costado de la Bombonera.</p>
+                </div>
+              </div>
+              <div class="highlight-row">
+                <span>📱</span>
+                <div>
+                  <strong>WhatsApp Directo: 980 053 992</strong>
+                  <p>Atención rápida para vacantes presenciales y virtuales.</p>
+                </div>
+              </div>
+              <div class="highlight-row">
+                <span>🗓️</span>
+                <div>
+                  <strong>Inicios de Enero: 11 y 12</strong>
+                  <p>Mañanas presenciales y tardes virtuales segmentadas por edad.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="enrollment-form" id="enrollmentForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="parentName">Nombre del padre / apoderado *</label>
+                <input type="text" id="parentName" name="parentName" placeholder="Ej. María Fernanda López" required />
+              </div>
+              <div class="form-group">
+                <label for="studentName">Nombre del estudiante *</label>
+                <input type="text" id="studentName" name="studentName" placeholder="Ej. Mateo" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="studentAge">Edad del estudiante *</label>
+                <input type="number" id="studentAge" name="studentAge" min="5" max="18" placeholder="Ej. 9" required />
+              </div>
+              <div class="form-group">
+                <label for="modalitySelect">Modalidad preferida *</label>
+                <select id="modalitySelect" name="modality" required>
+                  <option value="">Selecciona modalidad</option>
+                  <option value="Presencial (Colegio Santa María de Fátima)">Presencial (Colegio Santa María de Fátima)</option>
+                  <option value="Virtual (En vivo)">Virtual (En vivo)</option>
+                  <option value="Ambas / Quiero orientación">Ambas / Quiero orientación</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="workshopSelect">Taller de interés *</label>
+              <select id="workshopSelect" name="workshop" required>
+                <option value="">Elige un taller...</option>
+                <option value="Robótica con EV3 (Presencial)">Robótica con EV3 (Presencial)</option>
+                <option value="Impresión 3D (Presencial)">Impresión 3D (Presencial)</option>
+                <option value="Electrónica Kids - Presencial (Incluye Kit)">Electrónica Kids - Presencial (Incluye Kit)</option>
+                <option value="Arquitectura Kids (Presencial)">Arquitectura Kids (Presencial)</option>
+                <option value="Escultura con Yeso (Presencial)">Escultura con Yeso (Presencial)</option>
+                <option value="Ábaco Japonés y Cubo Rubik (Presencial)">Ábaco Japonés y Cubo Rubik (Presencial)</option>
+                <option value="Carpintería Digital: Máquinas de Corte y Láser CO2 (Presencial)">Carpintería Digital: Corte y Láser CO2 (Presencial)</option>
+                <option value="Electrónica Kids - Virtual (Incluye Kit)">Electrónica Kids - Virtual (Incluye Kit)</option>
+                <option value="Inteligencia Artificial para Escolares (Virtual)">Inteligencia Artificial para Escolares (Virtual)</option>
+                <option value="Robótica Creativa en Tinkercad (Virtual)">Robótica Creativa en Tinkercad (Virtual)</option>
+                <option value="Arquitectura Kids (Virtual)">Arquitectura Kids (Virtual)</option>
+                <option value="YouTuber Kids IA (Virtual)">YouTuber Kids IA (Virtual)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="notesInput">Horario preferido o consulta adicional</label>
+              <textarea id="notesInput" name="notes" rows="3" placeholder="Ej. Me interesa el Grupo 1 de Robótica EV3 o Electrónica Kids con kit."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--gold btn--lg btn--full">
+              Generar Solicitud de Inscripción
+            </button>
+
+            <div class="form-result" id="formResult" hidden>
+              <div class="form-result__header">
+                <strong>✅ ¡Solicitud lista!</strong>
+                <span>Envíala ahora mismo a nuestro WhatsApp <strong>980 053 992</strong> o copia el texto:</span>
+              </div>
+              <pre id="formSummaryText" class="form-result__preview"></pre>
+              <div class="form-result__actions">
+                <a href="#" class="btn btn--primary btn--sm" id="whatsappBtn" target="_blank" rel="noopener noreferrer">Enviar por WhatsApp (980 053 992)</a>
+                <button type="button" class="btn btn--secondary btn--sm" id="copySummaryBtn">Copiar mensaje</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="brand__logo-wrap">
+            <img src="logo.jpg" alt="Logo TECGO" class="brand__logo" />
+          </div>
+          <div class="brand__text">
+            <span class="brand__name">TECGO</span>
+            <span class="brand__tagline">Centro de Tecnología para Niños y Adolescentes</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Sede Presencial: <strong>Colegio Santa María de Fátima</strong> (Ref.: Al costado de la Bombonera).<br />
+          Informes e Inscripciones: <a href="https://wa.me/51980053992" target="_blank" rel="noopener noreferrer" style="color: var(--brand-gold); font-weight: 700;">WhatsApp 980 053 992</a>
+        </p>
+      </div>
+
+      <div>
+        <h4>Talleres Presenciales</h4>
+        <ul class="footer-links">
+          <li><a href="#talleres">Robótica con EV3 (6 a 15 años)</a></li>
+          <li><a href="#talleres">Impresión 3D y Láser CO2</a></li>
+          <li><a href="#talleres">Electrónica Kids (con Kit)</a></li>
+          <li><a href="#talleres">Arquitectura, Escultura y Ábaco + Rubik</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Talleres Virtuales</h4>
+        <ul class="footer-links">
+          <li><a href="#talleres">Electrónica Kids (con Kit)</a></li>
+          <li><a href="#talleres">IA para Escolares</a></li>
+          <li><a href="#talleres">Robótica en Tinkercad</a></li>
+          <li><a href="#talleres">Arquitectura Kids &amp; YouTuber IA</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Navegación</h4>
+        <ul class="footer-links">
+          <li><a href="#modalidades">Modalidades</a></li>
+          <li><a href="#horarios">Horarios Enero</a></li>
+          <li><a href="#flyers">Flyers Oficiales</a></li>
+          <li><a href="#inscripcion">Reservar Vacante</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear">2026</span> TECGO · Centro de Enseñanza Tecnológica para Niños y Adolescentes.</p>
+      <p>Colegio Santa María de Fátima · WhatsApp 980 053 992</p>
+    </div>
+  </footer>
+
+  <!-- Modal de Detalle de Taller -->
+  <div class="modal" id="workshopModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal="workshopModal"></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal="workshopModal" aria-label="Cerrar detalle">✕</button>
+      <div class="modal__body" id="workshopModalBody">
+        <!-- Contenido dinámico -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox de Flyers -->
+  <div class="modal modal--lightbox" id="flyerLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="modal__backdrop" data-close-modal="flyerLightbox"></div>
+    <div class="lightbox__content">
+      <button type="button" class="modal__close" data-close-modal="flyerLightbox" aria-label="Cerrar imagen">✕</button>
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxTitle" class="lightbox__caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
